@@ -1,0 +1,65 @@
+:root {
+  --bg: #101b16;
+  --bg-elevated: #14221a;
+  --surface: rgba(25, 40, 32, 0.88);
+  --surface-solid: #192820;
+  --surface-hover: #21372a;
+  --text: #eaf5ed;
+  --text-muted: #a6b9ac;
+  --text-subtle: #84998b;
+  --border: #304638;
+  --border-strong: #42604c;
+  --accent: #42b883;
+  --accent-bright: #65d6a0;
+  --accent-dark: #23966b;
+  --accent-soft: rgba(66, 184, 131, 0.15);
+  --accent-glow: rgba(66, 184, 131, 0.09);
+  --accent-glow-medium: rgba(66, 184, 131, 0.2);
+  --accent-glow-strong: rgba(66, 184, 131, 0.5);
+  --code-string: #8de0ad;
+  --danger: #e66b78;
+  --shadow: 0 20px 50px rgba(3, 15, 8, 0.32);
+  --shadow-card: 0 18px 36px rgba(3, 15, 8, 0.26);
+  --nav-bg: rgba(16, 27, 22, 0.88);
+  --button-gradient: linear-gradient(115deg, #23966b, #42b883);
+  --button-gradient-hover: linear-gradient(115deg, #1d805b, #39a875);
+  --hero-gradient: linear-gradient(105deg, #42b883 4%, #65d6a0 92%);
+  --button-text: #102319;
+  --focus-ring: #65d6a0;
+  --button-shadow: 0 10px 24px rgba(66, 184, 131, 0.18);
+  --badge-shadow: 0 12px 30px rgba(3, 15, 8, 0.2);
+  --selection-text: #ffffff;
+  --selection-bg: #23966b;
+}
+
+:root[data-theme='light'] {
+  --bg: #f3f8f4;
+  --bg-elevated: #ffffff;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-solid: #ffffff;
+  --surface-hover: #e2f2e7;
+  --text: #173a2b;
+  --text-muted: #52685b;
+  --text-subtle: #718477;
+  --border: #dce8df;
+  --border-strong: #bfd4c5;
+  --accent: #23966b;
+  --accent-bright: #18764f;
+  --accent-dark: #145b43;
+  --accent-soft: #e2f2e7;
+  --accent-glow: rgba(35, 150, 107, 0.08);
+  --accent-glow-medium: rgba(35, 150, 107, 0.15);
+  --accent-glow-strong: rgba(35, 150, 107, 0.42);
+  --code-string: #145b43;
+  --danger: #bd4856;
+  --shadow: 0 18px 45px rgba(23, 68, 43, 0.1);
+  --shadow-card: 0 18px 36px rgba(23, 68, 43, 0.12);
+  --nav-bg: rgba(243, 248, 244, 0.9);
+  --button-gradient: linear-gradient(115deg, #18764f, #1d805b);
+  --button-gradient-hover: linear-gradient(115deg, #145b43, #18764f);
+  --hero-gradient: linear-gradient(105deg, #145b43 4%, #18764f 56%, #23966b 100%);
+  --button-text: #ffffff;
+  --focus-ring: #23966b;
+  --button-shadow: 0 10px 24px rgba(35, 150, 107, 0.18);
+  --badge-shadow: 0 12px 30px rgba(23, 68, 43, 0.13);
+}
